@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Delivery Payment System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Choose Payment Method</h1>
+    <select id="paymentSelect">
+      <option value="">--Select--</option>
+      <option value="upi">UPI</option>
+      <option value="wallet">Wallet</option>
+      <option value="cod">Cash on Delivery</option>
+      <option value="creditcard">Credit Card</option>
+    </select>
+    <button onclick="processPayment()">Pay ₹500</button>
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
